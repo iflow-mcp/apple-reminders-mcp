@@ -1,9 +1,12 @@
 {
-  "name": "mcp-apple-reminders",
+  "name": "@iflow-mcp/apple-reminders-mcp",
   "author": "Nikhil Sonti",
   "version": "1.0.0",
   "description": "MCP server for Apple Reminders",
   "main": "dist/index.js",
+  "bin": {
+    "apple-reminders-mcp": "dist/index.js"
+  },
   "type": "module",
   "scripts": {
     "build": "tsc",
